@@ -1,0 +1,6 @@
+{
+  "name": "Bhai — Agentic Study Orchestrator",
+  "description": "BrainHeaters agentic Super-Agent that inspects student progress, weak topics, Pluto/Kabir/Lilic artifacts, and study plans via Zod-validated tools, delegates to specialists, and streams grounded answers with interactive Action Cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
